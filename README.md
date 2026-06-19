@@ -136,5 +136,3 @@ The website is publicly accessible through the AWS S3 Website Endpoint.
 AWS Cloud & DevOps Enthusiast
 
 GitHub: https://github.com/Ayushgarg0925
-
-LinkedIn: https://www.linkedin.com/in/your-linkedin-profile
